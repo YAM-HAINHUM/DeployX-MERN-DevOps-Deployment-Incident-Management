@@ -47,7 +47,7 @@ const AdminSidebarContent = ({ collapsed = false, onToggleCollapse, onClose }) =
       <div className={`flex items-center ${collapsed ? 'justify-center px-3' : 'justify-between px-4'} pt-6 pb-4`}>
         <div className="flex items-center gap-3 min-w-0">
           <div className="brand-mark flex-shrink-0 relative">
-            <Shield size={17} className="text-[#06101a]" strokeWidth={2.5} />
+            <img src="/logo.png" alt="" className="brand-logo-image" />
             <div className="absolute -right-1 -top-1 w-2 h-2 rounded-full border" style={{
               background: isDark ? '#10b981' : '#059669',
               borderColor: isDark ? 'var(--dx-bg)' : '#ffffff',

@@ -285,24 +285,24 @@ export const FormField = ({ label, error, hint, children }) => (
 
 // ─── Page Header ──────────────────────────────────────────
 export const PageHeader = ({ kicker, title, subtitle, action }) => (
-  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-    <div>
+  <div className="dx-page-header flex flex-col lg:flex-row lg:items-end justify-between gap-5">
+    <div className="min-w-0">
       {kicker && (
         <div className="flex items-center gap-2 text-[10px] font-bold tracking-[0.16em] uppercase mb-1.5" style={{ color: 'var(--dx-cyan)' }}>
           <span className="w-1.5 h-1.5 rounded-full" style={{ background: 'var(--dx-cyan)' }} />
           {kicker}
         </div>
       )}
-      <h1 className="text-xl sm:text-2xl font-semibold tracking-tight" style={{ color: 'var(--dx-text-0)' }}>
+      <h1 className="dx-page-title font-semibold tracking-tight" style={{ color: 'var(--dx-text-0)' }}>
         {title}
       </h1>
       {subtitle && (
-        <p className="text-xs sm:text-[13px] mt-1" style={{ color: 'var(--dx-text-2)' }}>
+        <p className="dx-page-subtitle text-xs sm:text-[13px] mt-2" style={{ color: 'var(--dx-text-2)' }}>
           {subtitle}
         </p>
       )}
     </div>
-    {action && <div className="flex items-center gap-2 flex-wrap">{action}</div>}
+    {action && <div className="flex items-center gap-2.5 flex-wrap lg:justify-end">{action}</div>}
   </div>
 );
 

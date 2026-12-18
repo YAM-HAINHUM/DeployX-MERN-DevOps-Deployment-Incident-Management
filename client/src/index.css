@@ -78,15 +78,25 @@
 
 /* ─── Brand Mark (shared with Login/Register) ───────────── */
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   display: grid;
   place-items: center;
+  overflow: hidden;
   border: 1px solid rgba(136, 238, 249, 0.52);
   border-radius: 12px;
   background: linear-gradient(145deg, #7be8ef, #47b9d1 60%, #3389aa);
   box-shadow: 0 4px 12px rgba(46, 179, 205, 0.15), inset 0 1px rgba(255,255,255,.62), inset 0 -3px 6px rgba(5, 65, 87, .3);
   transform: perspective(90px) rotateY(-7deg) rotateX(5deg);
+}
+
+.brand-mark .brand-logo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% center;
+  border-radius: inherit;
 }
 
 /* ─── Base Controls (Auth + App) ────────────────────────── */
@@ -308,7 +318,7 @@ textarea.input { resize: vertical; min-height: 80px; }
 }
 .auth-aside-content, .auth-aside-footer { position: relative; z-index: 1; }
 .auth-brand { display: flex; align-items: center; gap: 12px; color: #f0f6ff; font-weight: 650; font-size: 17px; letter-spacing: -.035em; }
-.auth-brand .brand-mark { width: 37px; height: 37px; }
+.auth-brand .brand-mark { width: 48px; height: 48px; }
 .auth-story { max-width: 490px; margin: clamp(48px, 8vh, 84px) auto clamp(35px, 6vh, 72px); }
 .auth-eyebrow, .auth-kicker, .auth-aside-footer, .auth-main-footer {
   color: #72859b;
@@ -438,7 +448,7 @@ textarea.input { resize: vertical; min-height: 80px; }
   .auth-mobile-brand { position: absolute; top: 24px; left: 24px; display: block; }
   .auth-theme-control { top: 22px; right: 22px; }
   .auth-brand-compact { font-size: 15px; }
-  .auth-brand-compact .brand-mark { width: 32px; height: 32px; }
+  .auth-brand-compact .brand-mark { width: 40px; height: 40px; }
   .auth-form-wrap { width: min(100%, 390px); }
   .auth-main-footer { right: 24px; left: 24px; }
   .auth-main-footer span:last-child { display: none; }
@@ -467,25 +477,25 @@ textarea.input { resize: vertical; min-height: 80px; }
 .dx-themed {
   color-scheme: dark;
   isolation: isolate;
-  --dx-bg: #060a12;
-  --dx-bg-mesh: radial-gradient(ellipse 80% 50% at 85% -10%, rgba(34, 211, 238, 0.085), transparent 60%),
-                radial-gradient(ellipse 60% 45% at 10% 10%, rgba(59, 130, 246, 0.07), transparent 55%),
-                #060a12;
-  --dx-sidebar: linear-gradient(180deg, rgba(10, 16, 29, 0.96) 0%, rgba(7, 11, 21, 0.99) 100%);
-  --dx-topbar: rgba(8, 13, 24, 0.78);
-  --dx-surface: #0c1322;
-  --dx-surface-2: #111a2e;
-  --dx-surface-3: #162138;
-  --dx-surface-elevated: linear-gradient(155deg, rgba(17, 26, 46, 0.96) 0%, rgba(11, 18, 33, 0.98) 100%);
-  --dx-glass: rgba(12, 19, 34, 0.76);
-  --dx-input-bg: #070c16;
-  --dx-border: rgba(148, 163, 184, 0.12);
-  --dx-border-strong: rgba(148, 163, 184, 0.22);
+  --dx-bg: #0a1120;
+  --dx-bg-mesh: radial-gradient(ellipse 80% 50% at 85% -10%, rgba(34, 211, 238, 0.11), transparent 60%),
+                radial-gradient(ellipse 60% 45% at 10% 10%, rgba(59, 130, 246, 0.095), transparent 55%),
+                #0a1120;
+  --dx-sidebar: linear-gradient(180deg, #0d1729 0%, #0a1221 100%);
+  --dx-topbar: rgba(11, 19, 34, 0.90);
+  --dx-surface: #111c30;
+  --dx-surface-2: #16233a;
+  --dx-surface-3: #1d2c46;
+  --dx-surface-elevated: linear-gradient(155deg, #17243b 0%, #111b2e 100%);
+  --dx-glass: rgba(16, 26, 44, 0.88);
+  --dx-input-bg: #0d1728;
+  --dx-border: rgba(148, 169, 197, 0.16);
+  --dx-border-strong: rgba(148, 169, 197, 0.28);
   --dx-border-hover: rgba(34, 211, 238, 0.35);
-  --dx-text-0: #f1f6fd;
-  --dx-text-1: #cbd8ec;
-  --dx-text-2: #7f93b0;
-  --dx-text-3: #526784;
+  --dx-text-0: #f4f7fc;
+  --dx-text-1: #d3deef;
+  --dx-text-2: #98abc5;
+  --dx-text-3: #7085a2;
   --dx-cyan: #22d3ee;
   --dx-cyan-soft: rgba(34, 211, 238, 0.12);
   --dx-cyan-border: rgba(34, 211, 238, 0.28);
@@ -596,7 +606,7 @@ textarea.input { resize: vertical; min-height: 80px; }
   -webkit-backdrop-filter: blur(16px) saturate(1.4);
   border-bottom: 1px solid var(--dx-border);
   transition: background 0.2s ease, border-color 0.2s ease;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .app-frame .app-main {
@@ -683,10 +693,10 @@ textarea.input { resize: vertical; min-height: 80px; }
   display: flex;
   align-items: center;
   gap: 11px;
-  min-height: 38px;
+  min-height: 44px;
   padding: 0 12px;
   border-radius: 10px;
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--dx-text-2);
   border: 1px solid transparent;
@@ -875,17 +885,6 @@ body {
   flex-direction: column;
 }
 
-/* Page shell: bounded max-width so content never stretches edge-to-edge on ultrawide */
-.page-shell {
-  width: 100%;
-  max-width: 1520px;
-  min-width: 0;
-  margin-inline: auto;
-  display: flex;
-  flex-direction: column;
-  contain: layout style;
-}
-
 /* Section spacing helper used across both panels */
 .dx-section {
   margin-bottom: 24px;
@@ -1041,8 +1040,7 @@ select option {
 }
 
 .app-frame .app-topbar {
-  overflow: visible;
-  min-height: 60px;
+  min-height: 68px;
   padding-inline: clamp(16px, 2.2vw, 32px);
 }
 
@@ -1054,7 +1052,7 @@ select option {
 
 .app-frame .page-shell {
   gap: 0;
-  padding: clamp(20px, 2.7vw, 40px);
+  padding: clamp(24px, 3vw, 48px);
 }
 
 .app-frame .page-shell > * {
@@ -1066,21 +1064,26 @@ select option {
 }
 
 .app-frame .page-shell h1 {
-  font-size: clamp(28px, 2.2vw, 34px);
+  font-size: clamp(28px, 2.4vw, 34px) !important;
   line-height: 1.18;
   letter-spacing: -0.035em;
 }
 
 .app-frame .page-shell h2 {
-  font-size: clamp(20px, 1.6vw, 24px);
+  font-size: clamp(19px, 1.5vw, 22px) !important;
   line-height: 1.3;
   letter-spacing: -0.025em;
 }
 
 .app-frame .page-shell h3 {
-  font-size: 17px;
+  font-size: 17px !important;
   line-height: 1.35;
   letter-spacing: -0.01em;
+}
+
+.app-frame .page-shell .dx-page-subtitle {
+  font-size: 15px !important;
+  line-height: 1.55;
 }
 
 .app-frame .page-shell :is(p, li, dd, dt, td, input, select, textarea) {
@@ -1103,15 +1106,15 @@ select option {
 }
 
 .app-frame .page-shell .text-lg {
-  font-size: 20px;
+  font-size: 20px !important;
 }
 
 .app-frame .page-shell .text-xl {
-  font-size: 26px;
+  font-size: clamp(28px, 2.4vw, 36px) !important;
 }
 
 .app-frame .page-shell .text-2xl {
-  font-size: clamp(30px, 2.8vw, 38px);
+  font-size: clamp(30px, 2.8vw, 40px) !important;
   line-height: 1.12;
 }
 
@@ -1166,23 +1169,21 @@ select option {
   -webkit-overflow-scrolling: touch;
 }
 
-.app-frame .page-shell .dx-nav-item {
-  min-height: 44px;
-  gap: 12px;
-  padding-inline: 12px;
-  font-size: 14px;
-}
-
 .app-frame .dx-nav-group-label {
-  font-size: 11px;
+  font-size: 12px;
   margin-bottom: 8px;
 }
 
 .app-frame .btn {
-  min-height: 40px;
+  min-height: 42px;
   padding: 9px 16px;
-  font-size: 14px;
+  font-size: 14px !important;
   border-radius: 10px;
+}
+
+.app-frame .page-shell .btn,
+.app-frame .app-topbar .btn {
+  font-size: 14px !important;
 }
 
 .app-frame .btn-icon {
@@ -1206,7 +1207,7 @@ select option {
 
 .app-frame .label {
   margin-bottom: 8px;
-  font-size: 13px;
+  font-size: 14px !important;
   letter-spacing: 0.035em;
 }
 
@@ -1214,14 +1215,30 @@ select option {
 .app-frame .dx-badge {
   min-height: 24px;
   padding: 3px 10px;
-  font-size: 11px;
+  font-size: 12px !important;
   letter-spacing: 0.04em;
 }
 
 .app-frame .theme-toggle {
   min-height: 38px;
   padding-inline: 12px;
-  font-size: 13px;
+  font-size: 14px !important;
+}
+
+.app-frame .app-topbar nav,
+.app-frame .app-topbar nav > a,
+.app-frame .app-topbar nav > span {
+  font-size: 14px !important;
+}
+
+.app-frame .app-sidebar [class*="text-[9px]"],
+.app-frame .app-sidebar [class*="text-[10px]"],
+.app-frame .app-sidebar [class*="text-[11px]"] {
+  font-size: 12px !important;
+}
+
+.app-frame .app-sidebar [class*="text-xs"] {
+  font-size: 13px !important;
 }
 
 .app-frame .chart-tooltip {
@@ -1241,8 +1258,15 @@ select option {
   min-width: 0;
 }
 
+.app-frame .page-shell :is(.flex, .grid) > * {
+  min-width: 0;
+}
+
 .app-frame .page-shell [class*="truncate"] {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
 }
 
 .app-frame .page-shell [class*="line-clamp"] {
@@ -1320,6 +1344,10 @@ html[data-theme="light"] .app-frame .dx-card-interactive {
   .app-frame .page-shell {
     padding: 24px;
   }
+
+  .app-frame .app-topbar {
+    min-height: 64px;
+  }
 }
 
 @media (max-width: 680px) {
@@ -1341,15 +1369,15 @@ html[data-theme="light"] .app-frame .dx-card-interactive {
   }
 
   .app-frame .page-shell h1 {
-    font-size: clamp(27px, 7vw, 32px);
+    font-size: clamp(28px, 8vw, 32px) !important;
   }
 
   .app-frame .page-shell h2 {
-    font-size: 21px;
+    font-size: 19px !important;
   }
 
   .app-frame .page-shell h3 {
-    font-size: 16px;
+    font-size: 16px !important;
   }
 
   .app-frame .page-shell .data-table th,
@@ -1360,7 +1388,7 @@ html[data-theme="light"] .app-frame .dx-card-interactive {
   }
 
   .app-frame .page-shell .text-2xl {
-    font-size: 30px;
+    font-size: 30px !important;
   }
 
   .app-frame .theme-toggle {
@@ -1379,7 +1407,7 @@ html[data-theme="light"] .app-frame .dx-card-interactive {
   }
 
   .app-frame .page-shell .grid[class*="grid-cols-3"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .app-frame .page-shell .btn {
@@ -1387,6 +1415,16 @@ html[data-theme="light"] .app-frame .dx-card-interactive {
   }
 
   .app-frame .page-shell .text-2xl {
-    font-size: 28px;
+    font-size: 28px !important;
+  }
+
+  .app-frame .app-topbar .theme-toggle {
+    width: 38px;
+    min-width: 38px;
+    padding-inline: 0;
+  }
+
+  .app-frame .app-topbar .theme-toggle span {
+    display: none;
   }
 }

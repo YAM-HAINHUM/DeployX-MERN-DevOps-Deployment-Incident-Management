@@ -20,7 +20,7 @@ const DEMO_ACCOUNTS = [
 
 const Brand = ({ compact = false }) => (
   <div className={`auth-brand ${compact ? 'auth-brand-compact' : ''}`}>
-    <span className="brand-mark"><Zap size={16} className="text-[#071016]" strokeWidth={2.5} /></span>
+    <span className="brand-mark"><img src="/logo.png" alt="" className="brand-logo-image" /></span>
     <span>Deploy<span className="text-cyan-300">X</span></span>
   </div>
 );

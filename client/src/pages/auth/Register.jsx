@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Zap, ArrowRight, Shield, Users, GitBranch, Activity, MoveUpRight } from 'lucide-react';
+import { ArrowRight, Shield, Users, GitBranch, Activity, MoveUpRight } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import AuthBubbles from '../../components/ui/AuthBubbles';
 import ThemeToggle from '../../components/ui/ThemeToggle';
@@ -34,7 +34,7 @@ const Register = () => {
         <div className="auth-grid" />
         <AuthBubbles />
         <div className="auth-aside-content">
-          <div className="auth-brand"><span className="brand-mark"><Zap size={16} className="text-[#071016]" strokeWidth={2.5} /></span><span>Deploy<span className="text-cyan-300">X</span></span></div>
+          <div className="auth-brand"><span className="brand-mark"><img src="/logo.png" alt="" className="brand-logo-image" /></span><span>Deploy<span className="text-cyan-300">X</span></span></div>
           <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }} className="auth-story">
             <div className="auth-eyebrow"><span className="auth-eyebrow-dot" /> A CALMER WAY TO OPERATE</div>
@@ -63,7 +63,7 @@ const Register = () => {
       <main className="auth-main">
         <div className="auth-theme-control"><ThemeToggle compact /></div>
         <div className="auth-mobile-brand">
-          <div className="auth-brand auth-brand-compact"><span className="brand-mark"><Zap size={16} className="text-[#071016]" strokeWidth={2.5} /></span><span>Deploy<span className="text-cyan-300">X</span></span></div>
+          <div className="auth-brand auth-brand-compact"><span className="brand-mark"><img src="/logo.png" alt="" className="brand-logo-image" /></span><span>Deploy<span className="text-cyan-300">X</span></span></div>
         </div>
         <motion.section initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }} className="auth-form-wrap">

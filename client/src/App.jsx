@@ -131,7 +131,7 @@ const AppContent = () => {
                 color: dark ? '#f1f6fd' : '#0f172a',
                 border: `1px solid ${dark ? 'rgba(148,163,184,0.22)' : '#cbd6e6'}`,
                 boxShadow: dark ? '0 16px 36px rgba(0,0,0,0.55)' : '0 12px 28px rgba(15,23,42,0.12)',
-                fontSize: '13px',
+                fontSize: '14px',
                 borderRadius: '12px',
               },
               success: { iconTheme: { primary: dark ? '#10b981' : '#059669', secondary: dark ? '#0c1322' : '#ffffff' } },
