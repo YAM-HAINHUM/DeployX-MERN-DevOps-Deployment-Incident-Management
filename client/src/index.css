@@ -941,8 +941,8 @@ body {
 }
 
 /* Light theme surface refinements (dark overrides already exist above) */
-.app-frame[data-theme=\"light\"] .dx-overflow-wrap,
-.dx-themed[data-theme=\"light\"] .dx-overflow-wrap {
+.app-frame[data-theme="light"] .dx-overflow-wrap,
+.dx-themed[data-theme="light"] .dx-overflow-wrap {
   background: var(--dx-surface);
   border-color: var(--dx-border);
 }
@@ -1022,4 +1022,371 @@ select option {
     scroll-behavior: auto !important;
   }
   .dx-card-interactive:hover, .brand-mark { transform: none !important; }
+}
+
+/* ─── Enterprise workspace refinements ──────────────────── */
+.app-frame {
+  min-width: 0;
+  font-size: 15px;
+}
+
+.app-frame .app-desktop {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.app-frame .app-sidebar {
+  overflow: hidden;
+}
+
+.app-frame .app-topbar {
+  overflow: visible;
+  min-height: 60px;
+  padding-inline: clamp(16px, 2.2vw, 32px);
+}
+
+.app-frame .app-main {
+  min-height: 0;
+  flex: 1 1 auto;
+  overscroll-behavior: contain;
+}
+
+.app-frame .page-shell {
+  gap: 0;
+  padding: clamp(20px, 2.7vw, 40px);
+}
+
+.app-frame .page-shell > * {
+  min-width: 0;
+}
+
+.app-frame .page-shell :is(section, article, .card, .dx-card, .dx-card-elevated, .dx-card-interactive) {
+  min-width: 0;
+}
+
+.app-frame .page-shell h1 {
+  font-size: clamp(28px, 2.2vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+.app-frame .page-shell h2 {
+  font-size: clamp(20px, 1.6vw, 24px);
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.app-frame .page-shell h3 {
+  font-size: 17px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.app-frame .page-shell :is(p, li, dd, dt, td, input, select, textarea) {
+  line-height: 1.55;
+}
+
+.app-frame .page-shell .text-xs,
+.app-frame .page-shell [class*="text-[10px]"],
+.app-frame .page-shell [class*="text-[11px]"] {
+  font-size: 13px !important;
+}
+
+.app-frame .page-shell [class*="text-[9px]"],
+.app-frame .page-shell [class*="text-[8px]"] {
+  font-size: 12px !important;
+}
+
+.app-frame .page-shell .text-sm {
+  font-size: 15px;
+}
+
+.app-frame .page-shell .text-lg {
+  font-size: 20px;
+}
+
+.app-frame .page-shell .text-xl {
+  font-size: 26px;
+}
+
+.app-frame .page-shell .text-2xl {
+  font-size: clamp(30px, 2.8vw, 38px);
+  line-height: 1.12;
+}
+
+.app-frame .page-shell .dx-card,
+.app-frame .page-shell .dx-card-elevated,
+.app-frame .page-shell .dx-card-interactive,
+.app-frame .page-shell .card,
+.app-frame .page-shell .card-elevated {
+  border-radius: 16px;
+  box-shadow: var(--dx-shadow-card);
+}
+
+.app-frame .page-shell .dx-card,
+.app-frame .page-shell .card {
+  background: var(--dx-surface);
+  border: 1px solid var(--dx-border);
+}
+
+.app-frame .page-shell .dx-card-elevated,
+.app-frame .page-shell .card-elevated {
+  background: var(--dx-surface-elevated);
+  border: 1px solid var(--dx-border);
+}
+
+.app-frame .page-shell .data-table,
+.app-frame .page-shell .dx-table {
+  width: 100%;
+  min-width: 680px;
+  table-layout: auto;
+}
+
+.app-frame .page-shell .data-table th,
+.app-frame .page-shell .dx-table th {
+  padding: 14px 16px;
+  color: var(--dx-text-2);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  background: var(--dx-surface-2);
+}
+
+.app-frame .page-shell .data-table td,
+.app-frame .page-shell .dx-table td {
+  padding: 14px 16px;
+  color: var(--dx-text-1);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.app-frame .page-shell .overflow-x-auto {
+  max-width: 100%;
+  overscroll-behavior-inline: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.app-frame .page-shell .dx-nav-item {
+  min-height: 44px;
+  gap: 12px;
+  padding-inline: 12px;
+  font-size: 14px;
+}
+
+.app-frame .dx-nav-group-label {
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.app-frame .btn {
+  min-height: 40px;
+  padding: 9px 16px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+
+.app-frame .btn-icon {
+  min-height: 38px;
+  min-width: 38px;
+  padding: 8px;
+}
+
+.app-frame .input,
+.app-frame .select {
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 15px;
+  line-height: 1.4;
+  border-radius: 10px;
+}
+
+.app-frame textarea.input {
+  min-height: 100px;
+}
+
+.app-frame .label {
+  margin-bottom: 8px;
+  font-size: 13px;
+  letter-spacing: 0.035em;
+}
+
+.app-frame .badge,
+.app-frame .dx-badge {
+  min-height: 24px;
+  padding: 3px 10px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.app-frame .theme-toggle {
+  min-height: 38px;
+  padding-inline: 12px;
+  font-size: 13px;
+}
+
+.app-frame .chart-tooltip {
+  color: var(--dx-text-0);
+  background: var(--dx-tooltip-bg);
+}
+
+.app-frame .recharts-responsive-container {
+  min-width: 0;
+}
+
+.app-frame .page-shell .grid {
+  min-width: 0;
+}
+
+.app-frame .page-shell .grid > * {
+  min-width: 0;
+}
+
+.app-frame .page-shell [class*="truncate"] {
+  overflow-wrap: anywhere;
+}
+
+.app-frame .page-shell [class*="line-clamp"] {
+  overflow-wrap: anywhere;
+}
+
+.app-frame .page-shell .metric-value {
+  font-size: clamp(30px, 2.8vw, 40px);
+  line-height: 1.08;
+}
+
+.app-frame .page-shell .metric-label {
+  color: var(--dx-text-2);
+  font-size: 13px;
+  letter-spacing: 0.045em;
+}
+
+.app-frame .page-shell [class*="min-h-"] {
+  min-width: 0;
+}
+
+.app-frame .page-shell [role="dialog"] {
+  max-height: calc(100dvh - 32px);
+}
+
+html[data-theme="light"] .app-frame [class~="text-[#f0f6ff]"],
+html[data-theme="light"] .app-frame [class~="text-[#f1f6fd]"],
+html[data-theme="light"] .app-frame [class~="text-[#e6edf3]"],
+html[data-theme="light"] .app-frame [class~="text-[#e3ecf4]"],
+html[data-theme="light"] .app-frame [class~="text-[#dfe8f1]"],
+html[data-theme="light"] .app-frame [class~="text-[#ebf1f8]"],
+html[data-theme="light"] .app-frame [class~="text-[#e7eef6]"],
+html[data-theme="light"] .app-frame [class~="text-[#c9d8ef]"] {
+  color: var(--dx-text-0) !important;
+}
+
+html[data-theme="light"] .app-frame [class~="text-[#3d5270]"],
+html[data-theme="light"] .app-frame [class~="text-[#484f58]"],
+html[data-theme="light"] .app-frame [class~="text-[#53647a]"],
+html[data-theme="light"] .app-frame [class~="text-[#60728a]"],
+html[data-theme="light"] .app-frame [class~="text-[#71839a]"],
+html[data-theme="light"] .app-frame [class~="text-[#7a92b4]"],
+html[data-theme="light"] .app-frame [class~="text-[#8293a8]"],
+html[data-theme="light"] .app-frame [class~="text-[#8b949e]"] {
+  color: var(--dx-text-2) !important;
+}
+
+html[data-theme="light"] .app-frame [class~="bg-[#0d1117]"],
+html[data-theme="light"] .app-frame [class~="bg-[#0d1220]"],
+html[data-theme="light"] .app-frame [class~="bg-[#0e1520]"],
+html[data-theme="light"] .app-frame [class~="bg-[#111827]"],
+html[data-theme="light"] .app-frame [class~="bg-[#1c2333]"] {
+  background-color: var(--dx-surface-2) !important;
+}
+
+html[data-theme="light"] .app-frame [class~="border-[#1e2a3a]"],
+html[data-theme="light"] .app-frame [class~="border-[#21262d]"],
+html[data-theme="light"] .app-frame [class~="border-[#30363d]"] {
+  border-color: var(--dx-border) !important;
+}
+
+html[data-theme="light"] .app-frame .card,
+html[data-theme="light"] .app-frame .card-elevated,
+html[data-theme="light"] .app-frame .dx-card,
+html[data-theme="light"] .app-frame .dx-card-elevated,
+html[data-theme="light"] .app-frame .dx-card-interactive {
+  color: var(--dx-text-1);
+}
+
+@media (max-width: 1023px) {
+  .app-frame .app-sidebar.hidden {
+    display: none !important;
+  }
+
+  .app-frame .page-shell {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .app-frame .page-shell {
+    padding: 20px 16px 28px;
+  }
+
+  .app-frame .app-topbar {
+    min-height: 58px;
+    padding-inline: 12px;
+  }
+
+  .app-frame .dx-card,
+  .app-frame .dx-card-elevated,
+  .app-frame .dx-card-interactive,
+  .app-frame .card,
+  .app-frame .card-elevated {
+    border-radius: 14px;
+  }
+
+  .app-frame .page-shell h1 {
+    font-size: clamp(27px, 7vw, 32px);
+  }
+
+  .app-frame .page-shell h2 {
+    font-size: 21px;
+  }
+
+  .app-frame .page-shell h3 {
+    font-size: 16px;
+  }
+
+  .app-frame .page-shell .data-table th,
+  .app-frame .page-shell .data-table td,
+  .app-frame .page-shell .dx-table th,
+  .app-frame .page-shell .dx-table td {
+    padding: 12px;
+  }
+
+  .app-frame .page-shell .text-2xl {
+    font-size: 30px;
+  }
+
+  .app-frame .theme-toggle {
+    min-height: 36px;
+    padding-inline: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .app-frame .page-shell {
+    padding-inline: 14px;
+  }
+
+  .app-frame .page-shell .grid[class*="grid-cols-2"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-frame .page-shell .grid[class*="grid-cols-3"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-frame .page-shell .btn {
+    padding-inline: 12px;
+  }
+
+  .app-frame .page-shell .text-2xl {
+    font-size: 28px;
+  }
 }
